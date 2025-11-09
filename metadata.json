@@ -1,0 +1,5 @@
+{
+  "name": "Real-Time Performance Dashboard",
+  "description": "A high-performance dashboard that visualizes real-time data streams using multiple chart types. It is designed to handle thousands of data points while maintaining a smooth user experience.",
+  "requestFramePermissions": []
+}
